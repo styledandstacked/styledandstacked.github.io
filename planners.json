@@ -14,5 +14,21 @@
   "cta": "See the planner",
   "price": "$9.99",
   "kind": "planner"
+ },
+ {
+  "slug": "bachelorette-planner",
+  "title": "Bachelorette Planning Kit",
+  "blurb": "46 print-and-write pages for group budget, itinerary, bookings and run sheet. $9.50",
+  "cta": "See the planner",
+  "price": "$9.50",
+  "kind": "planner"
+ },
+ {
+  "slug": "wedding-planner",
+  "title": "Wedding Planning Organizer",
+  "blurb": "59 print-and-write pages for budget, guest list, vendors and the day-of run sheet. $12.99",
+  "cta": "See the planner",
+  "price": "$12.99",
+  "kind": "planner"
  }
 ]
